@@ -10,3 +10,4 @@
 * https://www.tradeking.com/pro.php, https://developers.tradeking.com/
 * http://www.junotrade.com/index.php/junotradeapi, http://www.junotrade.com/
 * http://www.enclout.com/
+* http://www.google.com/intl/en/googlefinance/disclaimer/
