@@ -1,1 +1,10 @@
-http://www.kibot.com/
+* http://www.kibot.com/
+* http://dev.markitondemand.com/
+* http://www.financialcontent.com/services/online/web_services.php
+* http://cdyne.com/
+* http://www.activetick.com/activetick/contents/PersonalServicesDataAPIOverview.aspx
+* https://www.quantconnect.com/docs/REST#6.0
+* http://www.barchartondemand.com/index.php, http://freemarketdataapi.barchartondemand.com/
+* https://www.tradeking.com/pro.php, https://developers.tradeking.com/
+* http://www.junotrade.com/index.php/junotradeapi, http://www.junotrade.com/
+* http://www.enclout.com/, 
