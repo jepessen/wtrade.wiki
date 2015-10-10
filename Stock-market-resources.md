@@ -11,3 +11,4 @@
 * http://www.junotrade.com/index.php/junotradeapi, http://www.junotrade.com/
 * http://www.enclout.com/
 * http://www.google.com/intl/en/googlefinance/disclaimer/
+* https://www.quandl.com/blog/api-for-stock-data
